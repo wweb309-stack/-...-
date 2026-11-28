@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قيادة تُلهم... وإنجاز يُثمر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2fb;--sf:#fff;--tx:#2a1f3d;--mu:#6d6384;--pr:#6a2fb0;--tq:#14b8a6;--pk:#f4a6c8;--gd:#d4a537;--bd:#e6dff2;--sh:0 6px 22px rgba(106,47,176,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17102a;--sf:#241a3d;--tx:#f1eaff;--mu:#b3a7cf;--bd:#3a2d5c;--sh:0 6px 22px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#17102a;--sf:#241a3d;--tx:#f1eaff;--mu:#b3a7cf;--bd:#3a2d5c;--sh:0 6px 22px rgba(0,0,0,.4)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:1100px;margin:auto;padding:14px}
+.hero{background:linear-gradient(135deg,#5b1fa5,#8a4fd6 55%,#14b8a6);color:#fff;border-radius:26px;padding:30px 20px;text-align:center;box-shadow:var(--sh);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:rgba(244,166,200,.35)}
+.hero h1{margin:0;font-size:clamp(24px,5vw,42px);font-weight:800}
+.hero p{margin:6px 0 0;font-size:17px;opacity:.95}
+.hero .nm{display:inline-block;margin-top:12px;background:rgba(255,255,255,.18);border:1px solid var(--gd);border-radius:30px;padding:4px 22px;font-weight:700;font-size:20px;position:relative;z-index:1}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tools input,.tools select,.fld input,.fld textarea,.fld select{font:inherit;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:10px 14px;width:100%}
+.tools input{flex:1;min-width:200px;width:auto}.tools select{width:auto}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.row2{grid-template-columns:1fr}}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:22px;padding:18px;box-shadow:var(--sh)}
+.vm h2{margin:0 0 6px;font-size:20px}.vm .t{white-space:pre-wrap;color:var(--mu);min-height:70px}
+.vm.v{border-top:5px solid var(--pr)}.vm.m{border-top:5px solid var(--tq)}
+h2.sec{margin:26px 0 12px;font-size:24px;color:var(--pr);display:flex;align-items:center;gap:8px}
+h2.sec:before{content:"";width:8px;height:26px;border-radius:6px;background:linear-gradient(var(--gd),var(--pk))}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.st{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:14px;text-align:center;box-shadow:var(--sh)}
+.st b{display:block;font-size:30px;color:var(--pr)}.st span{color:var(--mu);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.sc{background:var(--sf);border-radius:22px;padding:18px;border:1px solid var(--bd);box-shadow:var(--sh);border-top:6px solid var(--c);transition:.2s;display:flex;flex-direction:column;gap:6px}
+.sc:hover{transform:translateY(-4px)}
+.sc .ic{font-size:34px;width:60px;height:60px;border-radius:18px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 18%,transparent)}
+.sc h3{margin:4px 0 0;font-size:18px}.sc small{color:var(--mu)}
+.btn{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--sf);color:var(--tx);border-radius:12px;padding:7px 14px;font-weight:500}
+.btn:hover{border-color:var(--pr)}
+.btn.pr{background:linear-gradient(135deg,var(--pr),#9a5fe0);color:#fff;border:0}
+.btn.dg{color:#c0392b}.btn.sm{padding:4px 10px;font-size:14px}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.fl{display:flex;gap:12px;align-items:flex-start;background:var(--sf);border:1px solid var(--bd);border-radius:18px;padding:12px;margin-bottom:10px}
+.fl .fi{font-size:30px}.fl .b{flex:1;min-width:0}.fl .n{font-weight:700;word-break:break-word}.fl .d{color:var(--mu);font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--bd);background:var(--sf);color:var(--tx);border-radius:30px;padding:5px 14px;font:inherit;cursor:pointer}
+.chip.on{background:var(--pr);color:#fff;border-color:var(--pr)}
+.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.badge{font-size:13px;background:color-mix(in srgb,var(--tq) 20%,transparent);border-radius:20px;padding:2px 12px}
+.ov{position:fixed;inset:0;background:rgba(20,10,40,.55);display:grid;place-items:center;z-index:50;padding:16px}
+.mb{background:var(--sf);color:var(--tx);border-radius:22px;padding:20px;width:min(480px,100%);max-height:90vh;overflow:auto}
+.mb h3{margin:0 0 10px}.fld{margin-bottom:10px}.fld label{display:block;font-size:14px;color:var(--mu)}
+.mact{display:flex;gap:8px;margin-top:12px}
+.em{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.em button{border:0;background:var(--bg);border-radius:8px;font-size:20px;cursor:pointer}
+#toast{position:fixed;bottom:20px;inset-inline:0;text-align:center;z-index:60;pointer-events:none}
+#toast span{background:var(--tx);color:var(--bg);padding:8px 18px;border-radius:20px}
+footer{text-align:center;color:var(--mu);margin:30px 0 14px;font-size:15px}
+.empty{text-align:center;color:var(--mu);padding:24px}
+@media print{.noprint,.tools{display:none!important}body{background:#fff;color:#000}.card,.fl{box-shadow:none}}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--bg);padding:8px 0;margin-bottom:6px}
+.bar[hidden],#gb[hidden]{display:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:41;background:var(--bg)}
+.btn:disabled{opacity:.5;cursor:default}
+.gbf{display:grid;gap:8px;margin:12px 0}.gbf input,.gbf textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:10px 14px;width:100%}
+.gm{display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--bd);padding:12px 0}.gm .b{flex:1;min-width:0;word-break:break-word}.gm .n{font-weight:700}.gm .d{color:var(--mu);font-size:13px;font-weight:400}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--pr),var(--tq));color:#fff;font-weight:800;flex:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar noprint" id="bar" hidden><button id="cloud" class="btn pr" data-a="cloud">☁️ حفظ في السحابة</button><span id="cs" class="badge">☁️ محفوظ في السحابة</span></div>
+<div id="hero" class="hero"><h1 id="h-t">قيادة تُلهم... وإنجاز يُثمر</h1><p id="h-s">المعلمة الأولى لمادة التربية الإسلامية</p><div class="nm" id="h-n">أ. منى العيسائية</div><div id="h-e" class="noprint" style="position:relative;z-index:1"></div></div>
+<div class="tools noprint"><input id="q" type="search" placeholder="🔎 ابحثي باسم القسم أو الملف أو نوعه أو وصفه"><select id="sort"><option value="manual">الترتيب اليدوي</option><option value="date">الأحدث أولًا</option><option value="name">حسب الاسم</option></select></div>
+<div id="app"></div>
+<section id="gb" hidden><h2 class="sec" id="gb-t">كلمة تترك أثرًا</h2><div class="card"><div id="gb-i"></div><div class="gbf noprint"><input id="gb-n" maxlength="60" placeholder="✍️ اسمك" autocomplete="name"><textarea id="gb-m" rows="3" maxlength="500" placeholder="اكتب كلمتك هنا…"></textarea><div class="acts"><button class="btn pr" id="gb-s" data-a="gbs">💜 إرسال الكلمة</button></div></div><div id="gb-l"></div></div></section>
+<footer id="ft">قيادة تُلهم... وإنجاز يُثمر | المعلمة الأولى لمادة التربية الإسلامية</footer>
+</div>
+<div id="modal"></div><div id="toast"></div>
+<input type="file" id="up" multiple hidden accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.png,.jpg,.jpeg,.gif,.webp,.svg,.mp4,.webm,.csv,.md,.json,.txt">
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let db=null,assets=null,dl=null,can=false,err=null;
+const S={sections:[],files:[],folders:[],main:{}},V={sec:null,fold:null,q:'',sort:'manual'};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const fmt=t=>t?new Date(t).toLocaleDateString('ar'):'—';
+const toast=m=>{$('#toast').innerHTML='<span>'+esc(m)+'</span>';clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').innerHTML='',3000)};
+const EMO=['🗂️','🌱','🤝','🔎','💡','👥','🎯','📊','🏡','🔄','💻','📚','🕌','⭐','🏆','📝','🎓','🧭'];
+function ftype(e){e=(e||'').toLowerCase();if(e==='pdf')return['📕','PDF'];if(/^docx?$/.test(e))return['📘','Word'];if(/^pptx?$/.test(e))return['📙','PowerPoint'];if(/^(xlsx?|csv)$/.test(e))return['📗','Excel'];if(/^(png|jpe?g|gif|webp|svg)$/.test(e))return['🖼️','صورة'];if(/^(mp4|webm)$/.test(e))return['🎬','فيديو'];return['📄',e||'ملف']}
+const secs=()=>[...S.sections].sort((a,b)=>(a.order||0)-(b.order||0));
+const secOf=id=>S.sections.find(s=>s.id===id);
+const filesOf=(sid,fold)=>S.files.filter(f=>f.sec===sid&&(!fold||f.fold===fold));
+function sortF(a){return [...a].sort((x,y)=>V.sort==='manual'?((x.ord??x.added??0)-(y.ord??y.added??0)):V.sort==='name'?x.name.localeCompare(y.name,'ar'):(y.added||0)-(x.added||0))}
+function modal(title,body,ok,okText){
+  $('#modal').innerHTML='<div class="ov"><div class="mb"><h3>'+title+'</h3><div id="mbody">'+body+'</div><div class="mact">'+(ok?'<button class="btn pr" id="mok">'+(okText||'حفظ')+'</button>':'')+'<button class="btn" id="mcx">'+(ok?'إلغاء':'إغلاق')+'</button></div></div></div>';
+  const close=()=>$('#modal').innerHTML='';
+  $('#mcx').onclick=close;
+  $('#mbody').onclick=e=>{const b=e.target.closest('.em button');if(b){$('#f-ic').value=b.textContent}};
+  if(ok)$('#mok').onclick=async()=>{$('#mok').disabled=true;try{await ok($('#mbody'))}catch(e){toast('تعذّر تنفيذ العملية')}close()};
+}
+const val=id=>$('#'+id).value.trim();
+const confirmBox=(msg,fn)=>modal('تأكيد',esc(msg),fn,'نعم، تأكيد');
+
+/* ---------- views ---------- */
+function stat(n,l){return '<div class="st"><b>'+n+'</b><span>'+l+'</span></div>'}
+function cnt(key){const ids=S.sections.filter(s=>s.key===key).map(s=>s.id);return S.files.filter(f=>ids.includes(f.sec)).length}
+function vmCard(k,t,ic,cls){return '<div class="card vm '+cls+'"><h2>'+ic+' '+esc(T(k==='vision'?'visT':'misT'))+'</h2><div class="t">'+(esc(S.main[k])||'لم يُكتب النص بعد.')+'</div>'+(can?'<div class="acts noprint"><button class="btn sm" data-a="vm" data-k="'+k+'">✏️ تعديل</button></div>':'')+'</div>'}
+function fileCard(f,showSec){
+  const [ic,tl]=ftype(f.ext),sc=showSec?secOf(f.sec):null,url=URLS[f.asset]||'#';
+  return '<div class="fl"'+(can&&!showSec&&V.sort==='manual'?' draggable="true" data-fid="'+f.id+'"':'')+'><div class="fi">'+ic+'</div><div class="b"><div class="n">'+(f.star?'⭐ ':'')+esc(f.name)+'</div><div class="d">'+tl+' · '+fmt(f.added)+(sc?' · '+esc(sc.icon)+' '+esc(sc.name):'')+'</div>'+(f.desc?'<div class="d">'+esc(f.desc)+'</div>':'')+
+  '<div class="acts" style="margin-top:8px">'+(f.wrap?'':'<a class="btn sm" href="'+url+'" target="_blank" rel="noopener">👁️ معاينة</a>')+'<button class="btn sm" data-a="dlf" data-id="'+f.id+'">⬇️ تنزيل</button>'+(can&&!showSec&&V.sort==='manual'?'<button class="btn sm" data-a="fup" data-id="'+f.id+'" title="أعلى">▲</button><button class="btn sm" data-a="fdn" data-id="'+f.id+'" title="أسفل">▼</button>':'')+(can?'<button class="btn sm" data-a="star" data-id="'+f.id+'">'+(f.star?'☆ إلغاء التمييز':'⭐ تمييز')+'</button><button class="btn sm" data-a="editf" data-id="'+f.id+'">✏️</button><button class="btn sm dg" data-a="delf" data-id="'+f.id+'">🗑️</button>':'')+'</div></div></div>'}
+function home(){
+  const recent=sortF(S.files).slice(0,5);
+  return '<div class="row2" style="margin-top:14px">'+vmCard('vision','الرؤية','👁️','v')+vmCard('mission','الرسالة','🚀','m')+'</div>'+
+  
+  '<h2 class="sec">'+esc(T('secT'))+'</h2><div class="grid">'+secs().map((s,i,a)=>
+  '<div class="sc"'+(can?' draggable="true" data-sid="'+s.id+'"':'')+' style="--c:'+esc(s.color||'#6a2fb0')+'"><div class="ic">'+esc(s.icon)+'</div><h3>'+esc(s.name)+'</h3><small>'+filesOf(s.id).length+' ملف · آخر تحديث: '+fmt(s.updated)+'</small>'+
+  '<div class="acts"><button class="btn pr sm" data-a="open" data-id="'+s.id+'">فتح القسم</button>'+(can?'<button class="btn sm" data-a="addfs" data-id="'+s.id+'">➕ ملف</button><button class="btn sm" data-a="es" data-id="'+s.id+'" title="تعديل">✏️</button><button class="btn sm" data-a="up" data-id="'+s.id+'" '+(i?'':'disabled')+'>▲</button><button class="btn sm" data-a="dn" data-id="'+s.id+'" '+(i<a.length-1?'':'disabled')+'>▼</button><button class="btn sm dg" data-a="ds" data-id="'+s.id+'">🗑️</button>':'')+'</div></div>').join('')+'</div>'+
+  (can?'<div class="acts noprint" style="margin-top:12px"><button class="btn pr" data-a="as">➕ إضافة قسم جديد</button></div>':'')+
+  
+  ''}
+function secView(){
+  const s=secOf(V.sec),fs=S.folders.filter(f=>f.sec===s.id),files=sortF(filesOf(s.id,V.fold));
+  return '<div class="card" style="margin-top:14px;border-top:6px solid '+esc(s.color)+'"><div class="top"><div><h2 style="margin:0">'+esc(s.icon)+' '+esc(s.name)+'</h2><span class="badge">آخر تحديث: '+fmt(s.updated)+'</span> <span class="badge">'+filesOf(s.id).length+' ملف</span></div><div class="acts noprint"><button class="btn" data-a="home">↩️ الرئيسية</button><button class="btn" data-a="print">🖨️ طباعة</button>'+(can?'<button class="btn pr" data-a="addf">➕ إضافة ملف</button>':'')+'</div></div>'+
+  
+  '</div><div style="margin-top:14px">'+(files.length?files.map(f=>fileCard(f)).join(''):'<div class="empty">لا توجد ملفات هنا بعد.</div>')+'</div>'}
+function search(){
+  const q=V.q.trim().toLowerCase(),sm=secs().filter(s=>s.name.toLowerCase().includes(q)),
+  fm=sortF(S.files.filter(f=>[f.name,f.desc,ftype(f.ext)[1],f.ext].join(' ').toLowerCase().includes(q)));
+  return '<h2 class="sec">نتائج البحث</h2>'+(sm.length?'<div class="grid">'+sm.map(s=>'<div class="sc" style="--c:'+esc(s.color)+'"><div class="ic">'+esc(s.icon)+'</div><h3>'+esc(s.name)+'</h3><div class="acts"><button class="btn pr sm" data-a="open" data-id="'+s.id+'">فتح القسم</button></div></div>').join('')+'</div><br>':'')+(fm.length?fm.map(f=>fileCard(f,true)).join(''):(sm.length?'':'<div class="empty">لا توجد نتائج.</div>'))}
+function render(){applyTexts();gbShow();
+  const A=$('#app');
+  if(!db){A.innerHTML='<div class="card empty" style="margin-top:14px">'+(err==='signin'?'يلزم تسجيل الدخول بحساب Claude لعرض المحتوى.':err?'تعذّر تحميل البيانات.':'جارٍ التحميل…')+'</div>';return}
+  if(V.sec&&!secOf(V.sec)&&S.sections.length)V.sec=null;
+  A.innerHTML=(V.q.trim()?search():V.sec&&secOf(V.sec)?secView():home())+'<div class="noprint" style="text-align:center;margin-top:16px"><span class="badge">'+(can?'وضع الإدارة':'عرض فقط')+'</span></div>';
+}
+
+/* ---------- actions ---------- */
+const touch=sid=>db.doc('sections/'+sid).update({updated:Date.now()});
+function secForm(s){s=s||{};return '<div class="fld"><label>اسم القسم</label><input id="f-nm" value="'+esc(s.name)+'"></div><div class="fld"><label>الأيقونة</label><input id="f-ic" value="'+esc(s.icon||'📁')+'"><div class="em">'+EMO.map(e=>'<button type="button">'+e+'</button>').join('')+'</div></div><div class="fld"><label>اللون</label><input id="f-co" type="color" value="'+(s.color||'#6a2fb0')+'"></div>'}
+async function swap(id,d){const a=secs(),i=a.findIndex(s=>s.id===id),j=i+d;if(j<0||j>=a.length)return;const x=a[i],y=a[j],ox=x.order||i,oy=y.order||j;await db.doc('sections/'+x.id).update({order:oy===ox?oy+d:oy});await db.doc('sections/'+y.id).update({order:ox})}
+async function removeFile(f){try{if(assets)await assets.delete(f.asset)}catch(e){}await db.doc('files/'+f.id).delete()}
+async function download(f){try{let b=await (await fetch('/_blob/'+f.asset)).blob();if(f.wrap){const j=JSON.parse(await b.text()),g=atob(j.d),u=new Uint8Array(g.length);for(let i=0;i<g.length;i++)u[i]=g.charCodeAt(i);b=new Blob([u],{type:j.t||'application/octet-stream'})}if(!dl)throw 0;await dl.save({filename:f.name.includes('.')?f.name:f.name+'.'+(f.ext||'bin'),data:b})}catch(e){window.open('/_blob/'+f.asset,'_blank')}}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-a]');if(!b||!db)return;
+  const a=b.dataset.a,id=b.dataset.id,f=S.files.find(x=>x.id===id),s=secOf(id);
+  try{
+  if(a==='open'){V.sec=id;V.fold=null;V.q='';$('#q').value='';render();scrollTo(0,0)}
+  else if(a==='home'){V.sec=null;render()}
+  else if(a==='fold'){V.fold=id||null;render()}
+  else if(a==='print')print();
+  else if(a==='gbs')gbSend();else if(a==='gbd')gbDel(b.dataset.u,b.dataset.m);else if(a==='dlf')download(f);
+  else if(!can)return;
+  else if(a==='vm'){const k=b.dataset.k;modal(k==='vision'?'تعديل الرؤية':'تعديل الرسالة','<div class="fld"><textarea id="f-t" rows="8">'+esc(S.main[k])+'</textarea></div>',async()=>db.doc('site/main').set({...S.main,[k]:val('f-t')}))}
+  else if(a==='notes')modal('كلمة تترك أثرًا','<div class="fld"><textarea id="f-t" rows="8">'+esc(S.main.notes)+'</textarea></div>',async()=>db.doc('site/main').set({...S.main,notes:val('f-t')}))
+  else if(a==='as')modal('قسم جديد',secForm(),async()=>{if(!val('f-nm'))return;await db.collection('sections').add({name:val('f-nm'),icon:val('f-ic')||'📁',color:val('f-co'),order:Math.max(0,...S.sections.map(x=>x.order||0))+1,updated:Date.now()})})
+  else if(a==='es')modal('تعديل القسم',secForm(s),async()=>{if(!val('f-nm'))return;await db.doc('sections/'+id).update({name:val('f-nm'),icon:val('f-ic')||'📁',color:val('f-co'),updated:Date.now()})})
+  else if(a==='ds')confirmBox('سيتم حذف القسم «'+s.name+'» وجميع ملفاته نهائيًا. هل أنتِ متأكدة؟',async()=>{for(const x of filesOf(id))await removeFile(x);for(const x of S.folders.filter(x=>x.sec===id))await db.doc('folders/'+x.id).delete();await db.doc('sections/'+id).delete()})
+  else if(a==='up')swap(id,-1);else if(a==='dn')swap(id,1);
+  else if(a==='texts')modal('تعديل العناوين والنصوص',[['title','العنوان الرئيسي'],['sub','العنوان الفرعي'],['name','الاسم'],['visT','عنوان مربع الرؤية'],['misT','عنوان مربع الرسالة'],['secT','عنوان الأقسام'],['noteT','عنوان الكلمة'],['foot','نص التذييل']].map(([k,l])=>'<div class="fld"><label>'+l+'</label><input id="t-'+k+'" value="'+esc(T(k))+'"></div>').join(''),async()=>{const m={...S.main};for(const k in DEF)m[k]=val('t-'+k)||DEF[k];await db.doc('site/main').set(m)})
+  else if(a==='addf')$('#up').click();
+  else if(a==='addfold')modal('مجلد جديد','<div class="fld"><label>اسم المجلد</label><input id="f-nm"></div>',async()=>{if(val('f-nm'))await db.collection('folders').add({sec:V.sec,name:val('f-nm')})})
+  else if(a==='renfold'){const fo=S.folders.find(x=>x.id===V.fold);modal('إعادة تسمية المجلد','<div class="fld"><input id="f-nm" value="'+esc(fo.name)+'"></div>',async()=>{if(val('f-nm'))await db.doc('folders/'+fo.id).update({name:val('f-nm')})})}
+  else if(a==='delfold')confirmBox('سيُحذف المجلد وتبقى ملفاته ضمن «الكل». متابعة؟',async()=>{const fid=V.fold;for(const x of S.files.filter(x=>x.fold===fid))await db.doc('files/'+x.id).update({fold:null});V.fold=null;await db.doc('folders/'+fid).delete()})
+  else if(a==='star'){await db.doc('files/'+id).update({star:!f.star})}
+  else if(a==='editf')modal('تعديل الملف','<div class="fld"><label>الاسم</label><input id="f-nm" value="'+esc(f.name)+'"></div><div class="fld"><label>القسم</label><select id="f-sec">'+secs().map(x=>'<option value="'+x.id+'"'+(x.id===f.sec?' selected':'')+'>'+esc(x.name)+'</option>').join('')+'</select></div><div class="fld"><label>وصف أو ملاحظات</label><textarea id="f-t" rows="4">'+esc(f.desc)+'</textarea></div>',async()=>{if(!val('f-nm'))return;const ns=val('f-sec')||f.sec;await db.doc('files/'+id).update({name:val('f-nm'),desc:val('f-t'),sec:ns});await touch(f.sec);if(ns!==f.sec)await touch(ns)})
+  else if(a==='cloud')cloudSave();else if(a==='addfs'){V.upT=id;$('#up').click()}else if(a==='fup'||a==='fdn')moveFile(id,a==='fup'?-1:1);else if(a==='delf')confirmBox('حذف الملف «'+f.name+'» نهائيًا؟',async()=>{await removeFile(f);await touch(f.sec)})
+  }catch(x){toast('تعذّر تنفيذ العملية')}
+});
+$('#up').onchange=async e=>{
+  const list=[...e.target.files];e.target.value='';const tg=V.upT||V.sec;V.upT=null;
+  if(!assets){toast('رفع الملفات متاح لصاحبة الموقع فقط');return}
+  let ok=0;
+  for(const file of list){
+    toast('جارٍ رفع: '+file.name);
+    try{
+      const r=await upl(file);
+      await db.collection('files').add({sec:tg,fold:(tg===V.sec?V.fold:null)||null,name:file.name,ext:(file.name.split('.').pop()||'').toLowerCase(),asset:r.id,wrap:isOff(file.name)?1:0,size:file.size,desc:'',star:false,added:Date.now()});
+      ok++;
+    }catch(x){toast(x&&x.code==='unsupported_type'?'صيغة «'+file.name+'» غير مدعومة في السحابة، حوّليها إلى PDF':'تعذّر رفع '+file.name+'، حاولي مرة أخرى')}
+  }
+  if(ok){await touch(tg);toast('تمت إضافة '+ok+' ملف')}
+};
+$('#q').oninput=e=>{V.q=e.target.value;render()};
+$('#sort').onchange=e=>{V.sort=e.target.value;render()};
+
+const DEF={title:'قيادة تُلهم... وإنجاز يُثمر',sub:'المعلمة الأولى لمادة التربية الإسلامية',name:'أ. منى العيسائية',visT:'الرؤية',misT:'الرسالة',secT:'الأقسام التوثيقية',noteT:'كلمة تترك أثرًا',foot:'قيادة تُلهم... وإنجاز يُثمر | المعلمة الأولى لمادة التربية الإسلامية'};
+const T=k=>(S.main&&S.main[k])||DEF[k];
+function applyTexts(){$('#h-t').textContent=T('title');$('#h-s').textContent=T('sub');$('#h-n').textContent=T('name');$('#ft').textContent=T('foot');document.title=T('title');$('#h-e').innerHTML=can?'<button class="btn sm" data-a="texts" style="margin-top:12px">✏️ تعديل العناوين</button>':'';$('#bar').hidden=!can;$('#gb-t').textContent=T('noteT')}
+let dragId=null;
+document.addEventListener('dragstart',e=>{const c=e.target.closest&&e.target.closest('[data-sid]');if(c){dragId=c.dataset.sid;e.dataTransfer.effectAllowed='move'}});
+document.addEventListener('dragover',e=>{if(dragId&&e.target.closest('[data-sid]'))e.preventDefault()});
+document.addEventListener('drop',async e=>{const c=e.target.closest('[data-sid]');if(!dragId||!c)return;e.preventDefault();const from=dragId,to=c.dataset.sid;dragId=null;if(from===to)return;const a=secs().map(s=>s.id);a.splice(a.indexOf(from),1);a.splice(a.indexOf(to),0,from);try{for(let i=0;i<a.length;i++){if(secOf(a[i]).order!==i+1)await db.doc('sections/'+a[i]).update({order:i+1})}}catch(x){toast('تعذّر تحريك القسم')}});
+document.addEventListener('dragend',()=>{dragId=null});
+/* ---------- السحابة: db + assets + user + downloads ---------- */
+const URLS=new Proxy({},{get:(_,k)=>'/_blob/'+k});
+let me=null,GB=[];
+const MT={pdf:'application/pdf',png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',gif:'image/gif',webp:'image/webp',svg:'image/svg+xml',mp4:'video/mp4',webm:'video/webm',csv:'text/csv',md:'text/markdown',json:'application/json',txt:'text/plain'};
+const mt=f=>MT[(f.name.split('.').pop()||'').toLowerCase()];
+const cs=t=>{const e=$('#cs');if(e)e.textContent=t};
+const sync=s=>cs(s&&s.metadata&&s.metadata.hasPendingWrites?'⏳ جارٍ الحفظ…':'☁️ محفوظ في السحابة');
+async function cloudSave(){const b=$('#cloud');b.disabled=true;cs('⏳ جارٍ الحفظ…');try{await db.doc('site/sync').set({at:Date.now()});cs('✅ تم الحفظ في السحابة · '+new Date().toLocaleTimeString('ar',{hour:'2-digit',minute:'2-digit'}));toast('تم الحفظ في السحابة')}catch(x){cs('⚠️ تعذّر الحفظ');toast('تعذّر الحفظ في السحابة، حاولي مجددًا')}b.disabled=false}
+const curList=()=>sortF(filesOf(V.sec,V.fold)).map(f=>f.id);
+async function reorderFiles(ids){for(let i=0;i<ids.length;i++){const f=S.files.find(x=>x.id===ids[i]);if(f&&f.ord!==i+1)await db.doc('files/'+f.id).update({ord:i+1})}}
+async function moveFile(id,d){const l=curList(),i=l.indexOf(id),j=i+d;if(i<0||j<0||j>=l.length)return;[l[i],l[j]]=[l[j],l[i]];try{await reorderFiles(l)}catch(x){toast('تعذّر الترتيب')}}
+let dragF=null;
+document.addEventListener('dragstart',e=>{const c=e.target.closest&&e.target.closest('[data-fid]');if(c){dragF=c.dataset.fid;e.dataTransfer.effectAllowed='move'}});
+document.addEventListener('dragover',e=>{if(dragF&&e.target.closest('[data-fid]'))e.preventDefault()});
+document.addEventListener('drop',async e=>{const c=e.target.closest('[data-fid]');if(!dragF||!c)return;e.preventDefault();const from=dragF,to=c.dataset.fid;dragF=null;if(from===to)return;const l=curList();l.splice(l.indexOf(from),1);l.splice(l.indexOf(to),0,from);try{await reorderFiles(l)}catch(x){toast('تعذّر الترتيب')}});
+document.addEventListener('dragend',()=>{dragF=null});
+/* ---------- كلمة تترك أثرًا ---------- */
+const nowF=t=>t?new Date(t).toLocaleString('ar',{dateStyle:'medium',timeStyle:'short'}):'';
+function gbList(){
+  const i=$('#gb-i'),l=$('#gb-l');if(!i||!l)return;
+  i.innerHTML=(S.main.notes?'<div style="white-space:pre-wrap;color:var(--mu)">'+esc(S.main.notes)+'</div>':'')+(can?'<div class="acts noprint" style="margin-top:6px"><button class="btn sm" data-a="notes">✏️ تعديل</button></div>':'');
+  l.innerHTML=GB.length?GB.map(m=>'<div class="gm"><div class="av">'+esc((m.name||'؟').trim().charAt(0))+'</div><div class="b"><div class="n">'+esc(m.name)+' <span class="d">'+nowF(m.at)+'</span></div><div style="white-space:pre-wrap">'+esc(m.text)+'</div></div>'+((can||(me&&m.u===me))?'<button class="btn sm dg noprint" data-a="gbd" data-u="'+esc(m.u)+'" data-m="'+esc(m.id)+'">🗑️</button>':'')+'</div>').join(''):'';
+}
+function gbShow(){const g=$('#gb');if(!g)return;g.hidden=!db||!!(V.q.trim()||(V.sec&&secOf(V.sec)));if(!g.hidden)gbList()}
+async function gbSend(){
+  const n=$('#gb-n').value.trim().slice(0,60),t=$('#gb-m').value.trim().slice(0,500),b=$('#gb-s');
+  if(!me){toast('يلزم تسجيل الدخول لترك كلمتك');return}
+  if(!n||!t){toast('اكتب اسمك وكلمتك أولًا');return}
+  b.disabled=true;
+  try{const r=db.doc('guestbook/'+me),s=await r.get(),items=((s.exists&&s.data().items)||[]).slice(-29);
+    items.push({id:uid(),name:n,text:t,at:Date.now()});await r.set({items});
+    $('#gb-m').value='';try{localStorage.setItem('gb-name',n)}catch(e){}toast('شكرًا لك، وصلت كلمتك 💜')}
+  catch(x){toast('تعذّر الإرسال — قد يلزم تسجيل الدخول أو صلاحية المشاركة')}
+  b.disabled=false}
+function gbDel(u,m){confirmBox('حذف هذه الكلمة نهائيًا؟',async()=>{const r=db.doc('guestbook/'+u),s=await r.get();if(!s.exists)return;const items=(s.data().items||[]).filter(x=>x.id!==m);if(items.length)await r.set({items});else await r.delete()})}
+const isOff=n=>/\.(docx?|pptx?|xlsx?)$/i.test(n);
+async function upl(file){
+  if(!isOff(file.name))return assets.upload(file,{type:mt(file)});
+  const u=new Uint8Array(await file.arrayBuffer());let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));
+  return assets.upload(new Blob([JSON.stringify({n:file.name,t:file.type,d:btoa(s)})],{type:'application/json'}),{type:'application/json'})}
+/* ---------- التشغيل ---------- */
+(async()=>{
+  const to=setTimeout(()=>{if(!db){err=x0;render()}},10000),x0='timeout';
+  try{
+    try{$('#gb-n').value=localStorage.getItem('gb-name')||''}catch(e){}
+    const c=window.claude;if(!c)throw 0;
+    const [d,a,u,w]=await Promise.all([c.use('db'),c.use('assets'),c.use('user'),c.use('downloads')]);
+    clearTimeout(to);db=d;assets=a;dl=w;
+    if(u){me=await u.id();can=!!(await u.canEdit())}
+    if(!db){err='signin';render();return}
+    const er=()=>{};
+    db.collection('sections').onSnapshot(s=>{S.sections=s.docs.map(x=>({id:x.id,...x.data()}));sync(s);render()},er);
+    db.collection('files').onSnapshot(s=>{S.files=s.docs.map(x=>({id:x.id,...x.data()}));sync(s);render()},er);
+    db.collection('folders').onSnapshot(s=>{S.folders=s.docs.map(x=>({id:x.id,...x.data()}));render()},er);
+    db.doc('site/main').onSnapshot(s=>{S.main=s.exists?s.data():{};render()},er);
+    db.collection('guestbook').onSnapshot(s=>{GB=s.docs.flatMap(d=>((d.data()||{}).items||[]).map(m=>({...m,u:d.id}))).sort((p,q)=>(q.at||0)-(p.at||0));gbList()},er);
+    render();
+  }catch(x){clearTimeout(to);err=x||'e';render()}
+})();
+</script>
+</body>
+</html>
